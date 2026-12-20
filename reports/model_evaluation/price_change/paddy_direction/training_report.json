@@ -1,0 +1,113 @@
+{
+    "experiment": "Paddy 7-day three-class direction classification",
+    "class_mapping": {
+        "0": "Decrease",
+        "1": "Unchanged",
+        "2": "Increase"
+    },
+    "training_records": 963613,
+    "testing_records": 111500,
+    "validation_boundary": "2019-05-21",
+    "best_estimators": 361,
+    "class_weighting": "balanced",
+    "test_accuracy": 0.7791659192825112,
+    "test_balanced_accuracy": 0.6695631286447706,
+    "test_macro_f1": 0.6398253159714661,
+    "test_weighted_f1": 0.7753643676571218,
+    "majority_baseline_accuracy": 0.6628071748878924,
+    "majority_baseline_macro_f1": 0.26573823868366026,
+    "direction_accuracy_on_changed_records": 53.60002127829348,
+    "classification_report": {
+        "Decrease": {
+            "precision": 0.4618798171565847,
+            "recall": 0.7923415946425505,
+            "f1-score": 0.5835757345811728,
+            "support": 17471.0
+        },
+        "Unchanged": {
+            "precision": 0.9337914240931482,
+            "recall": 0.9028726844647714,
+            "f1-score": 0.9180718084191554,
+            "support": 73903.0
+        },
+        "Increase": {
+            "precision": 0.6263278070088355,
+            "recall": 0.31347510682699,
+            "f1-score": 0.41782840491407003,
+            "support": 20126.0
+        },
+        "accuracy": 0.7791659192825112,
+        "macro avg": {
+            "precision": 0.6739996827528562,
+            "recall": 0.6695631286447706,
+            "f1-score": 0.6398253159714661,
+            "support": 111500.0
+        },
+        "weighted avg": {
+            "precision": 0.8043494470328112,
+            "recall": 0.7791659192825112,
+            "f1-score": 0.7753643676571218,
+            "support": 111500.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            13843,
+            1564,
+            2064
+        ],
+        [
+            5478,
+            66725,
+            1700
+        ],
+        [
+            10650,
+            3167,
+            6309
+        ]
+    ],
+    "features": [
+        "State",
+        "District",
+        "Market",
+        "Commodity_Group",
+        "Modal_Price",
+        "Min_Price",
+        "Max_Price",
+        "Observation_Count",
+        "Variety_Count",
+        "Year",
+        "Month",
+        "Quarter",
+        "Day",
+        "DayOfWeek",
+        "DayOfYear",
+        "WeekOfYear",
+        "Month_Sin",
+        "Month_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "DayOfYear_Sin",
+        "DayOfYear_Cos",
+        "Lag_1_Observations",
+        "Lag_7_Observations",
+        "Lag_14_Observations",
+        "Lag_30_Observations",
+        "Rolling_Mean_7",
+        "Rolling_Std_7",
+        "Rolling_Median_7",
+        "Rolling_Mean_14",
+        "Rolling_Std_14",
+        "Rolling_Median_14",
+        "Rolling_Mean_30",
+        "Rolling_Std_30",
+        "Rolling_Median_30",
+        "Previous_Price",
+        "Price_Change",
+        "Price_Change_Percent",
+        "Days_Since_Previous_Observation"
+    ],
+    "model_path": "C:\\Users\\kakal\\agrimarket-intelligence\\models\\xgboost\\paddy_7_day_direction_classifier.json",
+    "prediction_path": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\price_change\\paddy_direction\\predictions.parquet"
+}

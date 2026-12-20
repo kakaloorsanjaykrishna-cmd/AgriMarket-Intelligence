@@ -1,0 +1,484 @@
+
+/* =========================================================
+   AGRIMARKET INTELLIGENCE
+   COMMON COMPONENT STYLES
+========================================================= */
+
+/* 1. STAT CARD */
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  transition: 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+}
+
+.stat-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-card-title {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.stat-card-value {
+  color: #172033;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.stat-card-description {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.stat-card-icon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 11px;
+  color: #15803d;
+  background: #dcfce7;
+}
+
+/* 2. SELECT FIELD */
+
+.select-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.select-field label {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.select-field select {
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 12px;
+  color: #172033;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+.select-field select:focus {
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.1);
+}
+
+/* 3. LOADING SPINNER */
+
+.loading-container {
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.loading-spinner {
+  width: 30px;
+  height: 30px;
+  border: 3px solid #dcfce7;
+  border-top-color: #15803d;
+  border-radius: 50%;
+  animation: component-spin 0.8s linear infinite;
+}
+
+@keyframes component-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 4. ERROR MESSAGE */
+
+.error-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+  color: #991b1b;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.error-message button {
+  margin-left: auto;
+  padding: 5px 10px;
+  color: #991b1b;
+  background: #ffffff;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* 5. EMPTY STATE */
+
+.empty-state {
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  text-align: center;
+  color: #64748b;
+}
+
+.empty-state h3 {
+  color: #334155;
+  font-size: 15px;
+}
+
+.empty-state p {
+  max-width: 400px;
+  font-size: 12px;
+}
+
+/* 6. COMMON BUTTONS */
+
+.component-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.component-button-primary {
+  color: #ffffff;
+  background: #15803d;
+}
+
+.component-button-primary:hover {
+  background: #166534;
+}
+
+.component-button-secondary {
+  color: #334155;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+}
+
+.component-button-secondary:hover {
+  background: #e2e8f0;
+}
+
+.component-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================================
+   7. FORECAST PANEL
+========================================================= */
+
+.forecast-panel {
+  width: 100%;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.forecast-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.forecast-panel-header h2 {
+  margin-bottom: 5px;
+  font-size: 20px;
+}
+
+.forecast-panel-header p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.forecast-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #15803d;
+  background: #dcfce7;
+  border-radius: 12px;
+}
+
+/* FORECAST FORM */
+
+.forecast-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.forecast-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.forecast-form .form-group label {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.forecast-form .form-group input,
+.forecast-form .form-group select {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  color: #172033;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+}
+
+.forecast-form .form-group input:focus,
+.forecast-form .form-group select:focus {
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.1);
+}
+
+/* FORECAST SUBMIT BUTTON */
+
+.forecast-submit-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 22px;
+  padding: 0 20px;
+  color: #ffffff;
+  background: #15803d;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.forecast-submit-button:hover {
+  background: #166534;
+}
+
+.forecast-submit-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* FORECAST MESSAGES */
+
+.forecast-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 9px;
+}
+
+.forecast-message > svg {
+  flex-shrink: 0;
+}
+
+.forecast-message p {
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+.forecast-warning {
+  color: #92400e;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.forecast-error {
+  color: #991b1b;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.forecast-message-note {
+  margin-top: 10px;
+}
+
+/* FORECAST RESULT */
+
+.forecast-result {
+  padding: 20px;
+  margin-top: 24px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 12px;
+}
+
+.forecast-result-header > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #166534;
+}
+
+.forecast-result-header h3 {
+  font-size: 16px;
+}
+
+.forecast-result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.forecast-result-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #dcfce7;
+  border-radius: 9px;
+}
+
+.forecast-result-card span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.forecast-result-card strong {
+  color: #166534;
+  font-size: 19px;
+}
+
+.forecast-result-card small {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #64748b;
+}
+
+.forecast-result-details {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.forecast-result-details p {
+  color: #475569;
+  font-size: 13px;
+}
+
+.forecast-disclaimer {
+  padding-top: 12px;
+  margin-top: 18px;
+  border-top: 1px solid #dcfce7;
+  font-size: 12px;
+}
+
+/* FORECAST SPINNER */
+
+.spin {
+  animation: forecast-spin 1s linear infinite;
+}
+
+@keyframes forecast-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 8. RESPONSIVE COMPONENTS */
+
+@media (max-width: 768px) {
+  .stat-card {
+    padding: 16px;
+  }
+
+  .stat-card-value {
+    font-size: 22px;
+  }
+
+  .forecast-panel {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .forecast-form-grid,
+  .forecast-result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .forecast-submit-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .stat-card {
+    padding: 13px;
+  }
+
+  .stat-card-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .forecast-panel {
+    padding: 15px;
+  }
+
+  .forecast-panel-header h2 {
+    font-size: 18px;
+  }
+}

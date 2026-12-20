@@ -1,0 +1,83 @@
+[
+    {
+        "horizon_days": 7,
+        "model_fit_records": 1427114,
+        "validation_records": 87257,
+        "training_records": 1515597,
+        "testing_records": 477469,
+        "validation_start_date": "2019-05-21 00:00:00",
+        "feature_count": 40,
+        "best_iteration": 96,
+        "selected_estimators": 97,
+        "xgboost_metrics": {
+            "MAE": 474.1192694029614,
+            "RMSE": 1092.4040057516947,
+            "MAPE_Percent": 27.244935729533516,
+            "sMAPE_Percent": 15.91841381434494
+        },
+        "baseline_metrics": {
+            "MAE": 313.683361544894,
+            "RMSE": 1301.0156954183826,
+            "MAPE_Percent": 11.302394666583327,
+            "sMAPE_Percent": 10.369281865565052
+        },
+        "training_time_seconds": 98.45,
+        "model_path": "C:\\Users\\kakal\\agrimarket-intelligence\\models\\xgboost\\xgboost_7_day.json",
+        "prediction_path": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\xgboost_7_day_predictions.parquet",
+        "feature_importance_path": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\xgboost_7_day_feature_importance.csv"
+    },
+    {
+        "horizon_days": 15,
+        "model_fit_records": 1374089,
+        "validation_records": 83656,
+        "training_records": 1460027,
+        "testing_records": 463293,
+        "validation_start_date": "2019-05-03 00:00:00",
+        "feature_count": 40,
+        "best_iteration": 128,
+        "selected_estimators": 129,
+        "xgboost_metrics": {
+            "MAE": 679.7525894524497,
+            "RMSE": 1275.7639751914987,
+            "MAPE_Percent": 31.882156014172892,
+            "sMAPE_Percent": 21.18310021088622
+        },
+        "baseline_metrics": {
+            "MAE": 432.37268037784577,
+            "RMSE": 1415.9972078925257,
+            "MAPE_Percent": 15.650596138381992,
+            "sMAPE_Percent": 14.189388378013781
+        },
+        "training_time_seconds": 101.91,
+        "model_path": "C:\\Users\\kakal\\agrimarket-intelligence\\models\\xgboost\\xgboost_15_day.json",
+        "prediction_path": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\xgboost_15_day_predictions.parquet",
+        "feature_importance_path": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\xgboost_15_day_feature_importance.csv"
+    },
+    {
+        "horizon_days": 30,
+        "model_fit_records": 1326043,
+        "validation_records": 81503,
+        "training_records": 1412330,
+        "testing_records": 445065,
+        "validation_start_date": "2019-03-31 00:00:00",
+        "feature_count": 40,
+        "best_iteration": 106,
+        "selected_estimators": 107,
+        "xgboost_metrics": {
+            "MAE": 706.2419830830361,
+            "RMSE": 1185.4139585378718,
+            "MAPE_Percent": 27.40423129226172,
+            "sMAPE_Percent": 22.4655977078439
+        },
+        "baseline_metrics": {
+            "MAE": 560.8808262808459,
+            "RMSE": 1406.2972158269076,
+            "MAPE_Percent": 21.912620769476,
+            "sMAPE_Percent": 18.27045335926695
+        },
+        "training_time_seconds": 85.87,
+        "model_path": "C:\\Users\\kakal\\agrimarket-intelligence\\models\\xgboost\\xgboost_30_day.json",
+        "prediction_path": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\xgboost_30_day_predictions.parquet",
+        "feature_importance_path": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\xgboost_30_day_feature_importance.csv"
+    }
+]

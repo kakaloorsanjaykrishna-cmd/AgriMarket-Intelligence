@@ -1,0 +1,441 @@
+
+/* =========================================================
+   AGRIMARKET INTELLIGENCE
+   MANDI COMPARISON AND TABLE STYLES
+========================================================= */
+
+/* MANDI PAGE */
+
+.mandi-comparison-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+}
+
+.mandi-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.mandi-page-header h2 {
+  color: #172033;
+  font-size: 21px;
+}
+
+.mandi-page-header p {
+  margin-top: 5px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* FILTER PANEL */
+
+.mandi-filter-panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+.mandi-filter-panel .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.mandi-filter-panel label {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mandi-filter-panel select {
+  width: 100%;
+  min-height: 41px;
+  padding: 8px 12px;
+  color: #172033;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+}
+
+.mandi-filter-panel select:focus {
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.1);
+}
+
+/* RANKING CARDS */
+
+.mandi-ranking-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ranking-card {
+  min-width: 0;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.ranking-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ranking-cheapest .ranking-card-heading {
+  color: #15803d;
+}
+
+.ranking-expensive .ranking-card-heading {
+  color: #b45309;
+}
+
+.ranking-card h3 {
+  margin-top: 16px;
+  color: #172033;
+  font-size: 16px;
+}
+
+.ranking-card > strong {
+  display: block;
+  margin-top: 9px;
+  color: #166534;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.ranking-card > p {
+  margin-top: 5px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.ranking-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 17px;
+  padding-top: 12px;
+  color: #64748b;
+  border-top: 1px solid #e2e8f0;
+  font-size: 11px;
+}
+
+.ranking-card-footer span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* COMPARISON CHART */
+
+.chart-card {
+  min-width: 0;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.chart-header h3 {
+  color: #172033;
+  font-size: 16px;
+}
+
+.chart-header p {
+  margin-top: 5px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.chart-container {
+  width: 100%;
+  min-width: 0;
+  height: 320px;
+}
+
+/* TABLE SECTION */
+
+.mandi-table-section {
+  min-width: 0;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+.mandi-table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.mandi-table-heading h3 {
+  color: #172033;
+  font-size: 16px;
+}
+
+.mandi-table-heading p {
+  margin-top: 5px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.mandi-table-heading > span {
+  padding: 5px 10px;
+  color: #166534;
+  background: #dcfce7;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* TABLE RESPONSIVE WRAPPER */
+
+.table-responsive {
+  width: 100%;
+  margin-top: 18px;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+}
+
+.mandi-table {
+  width: 100%;
+  min-width: 1050px;
+  border-collapse: collapse;
+  background: #ffffff;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.mandi-table th,
+.mandi-table td {
+  padding: 13px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.mandi-table th {
+  position: sticky;
+  top: 0;
+  color: #64748b;
+  background: #f8fafc;
+  font-weight: 600;
+}
+
+.mandi-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.mandi-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.mandi-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.market-name {
+  color: #172033;
+  font-weight: 600;
+}
+
+.market-price {
+  color: #166534;
+  font-weight: 700;
+}
+
+.table-secondary-text {
+  display: block;
+  margin-top: 3px;
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+/* DATA FRESHNESS */
+
+.freshness-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.freshness-badge.fresh {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.freshness-badge.moderate {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.freshness-badge.stale {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+/* RANKING LABELS */
+
+.ranking-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.cheapest-label {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.expensive-label {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.normal-label {
+  color: #475569;
+  background: #f1f5f9;
+}
+
+/* EMPTY STATE */
+
+.mandi-comparison-page .empty-state {
+  min-height: 170px;
+  padding: 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+}
+
+.mandi-comparison-page .empty-state h3 {
+  color: #334155;
+  font-size: 15px;
+}
+
+.mandi-comparison-page .empty-state p {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* DATA NOTE */
+
+.mandi-data-note {
+  padding: 12px 14px;
+  color: #64748b;
+  background: #f1f5f9;
+  border-radius: 8px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* ANOMALY COMPONENT SUPPORT */
+
+.anomaly-overview {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.anomaly-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.anomaly-summary-card {
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.anomaly-summary-card strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 23px;
+}
+
+.anomaly-summary-card span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.anomaly-high {
+  color: #dc2626;
+}
+
+.anomaly-medium {
+  color: #d97706;
+}
+
+.anomaly-low {
+  color: #15803d;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .mandi-table-section,
+  .chart-card {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 650px) {
+  .mandi-filter-panel,
+  .mandi-ranking-grid,
+  .anomaly-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mandi-page-header {
+    align-items: flex-start;
+  }
+
+  .mandi-table-heading {
+    align-items: flex-start;
+  }
+
+  .ranking-card-footer {
+    flex-wrap: wrap;
+  }
+
+  .chart-container {
+    height: 280px;
+  }
+}

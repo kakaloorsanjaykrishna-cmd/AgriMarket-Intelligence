@@ -1,0 +1,86 @@
+[
+    {
+        "model": "Prophet",
+        "horizon_days": 7,
+        "training_series": 1521,
+        "successful_series": 579,
+        "skipped_series": 1791,
+        "failed_series": 0,
+        "prediction_records": 219413,
+        "minimum_history_records": 30,
+        "skip_reasons": {
+            "missing_training_series": 1739,
+            "insufficient_history": 52
+        },
+        "prophet_metrics": {
+            "MAE": 798.5946615697508,
+            "RMSE": 2096.5084340667645,
+            "MAPE_Percent": 51.25115932461417,
+            "sMAPE_Percent": 35.00808943838327
+        },
+        "baseline_metrics": {
+            "MAE": 226.4987536745772,
+            "RMSE": 522.1374917054288,
+            "MAPE_Percent": 11.465329924014052,
+            "sMAPE_Percent": 9.402838021432181
+        },
+        "training_time_seconds": 583.45,
+        "prediction_file": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\prophet_7_day_predictions.parquet"
+    },
+    {
+        "model": "Prophet",
+        "horizon_days": 15,
+        "training_series": 1479,
+        "successful_series": 560,
+        "skipped_series": 1727,
+        "failed_series": 0,
+        "prediction_records": 212048,
+        "minimum_history_records": 30,
+        "skip_reasons": {
+            "missing_training_series": 1677,
+            "insufficient_history": 50
+        },
+        "prophet_metrics": {
+            "MAE": 878.7802573116945,
+            "RMSE": 2905.3648184603558,
+            "MAPE_Percent": 54.59698749499828,
+            "sMAPE_Percent": 34.32050931879413
+        },
+        "baseline_metrics": {
+            "MAE": 293.3636325737569,
+            "RMSE": 651.4448449451388,
+            "MAPE_Percent": 15.359769007498514,
+            "sMAPE_Percent": 12.45815198594883
+        },
+        "training_time_seconds": 416.67,
+        "prediction_file": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\prophet_15_day_predictions.parquet"
+    },
+    {
+        "model": "Prophet",
+        "horizon_days": 30,
+        "training_series": 1440,
+        "successful_series": 527,
+        "skipped_series": 1468,
+        "failed_series": 0,
+        "prediction_records": 205828,
+        "minimum_history_records": 30,
+        "skip_reasons": {
+            "missing_training_series": 1417,
+            "insufficient_history": 51
+        },
+        "prophet_metrics": {
+            "MAE": 975.0138339190069,
+            "RMSE": 3030.3896822579236,
+            "MAPE_Percent": 56.28587817924314,
+            "sMAPE_Percent": 36.451937122320324
+        },
+        "baseline_metrics": {
+            "MAE": 387.92112968109296,
+            "RMSE": 850.0515563627973,
+            "MAPE_Percent": 21.994927136140948,
+            "sMAPE_Percent": 16.616801595084386
+        },
+        "training_time_seconds": 434.46,
+        "prediction_file": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\prophet_30_day_predictions.parquet"
+    }
+]

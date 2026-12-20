@@ -1,0 +1,95 @@
+[
+    {
+        "model": "ARIMA",
+        "horizon_days": 7,
+        "prediction_records": 217678,
+        "successful_series": 568,
+        "skipped_series": 1801,
+        "failed_series": 1,
+        "training_time_seconds": 92.15,
+        "metrics": {
+            "MAE": 8.46820294036848e+38,
+            "RMSE": 3.819363545753738e+41,
+            "MAPE": 1.1376797605456963e+37,
+            "sMAPE": 35.05355653422812,
+            "records_evaluated": 217678
+        },
+        "persistence_baseline": {
+            "MAE": 227.6177153410083,
+            "RMSE": 523.7903959149756,
+            "MAPE": 11.518245517497684,
+            "sMAPE": 9.442663653028795,
+            "records_evaluated": 217678
+        },
+        "configuration": {
+            "order": [
+                5,
+                1,
+                0
+            ],
+            "minimum_history_records": 50
+        }
+    },
+    {
+        "model": "ARIMA",
+        "horizon_days": 15,
+        "prediction_records": 211186,
+        "successful_series": 547,
+        "skipped_series": 1739,
+        "failed_series": 1,
+        "training_time_seconds": 67.27,
+        "metrics": {
+            "MAE": 3.8489086562058576e+19,
+            "RMSE": 1.4618687554514565e+22,
+            "MAPE": 2.0017685681510935e+18,
+            "sMAPE": 33.1354793005242,
+            "records_evaluated": 211186
+        },
+        "persistence_baseline": {
+            "MAE": 293.4191324235508,
+            "RMSE": 652.1082581765302,
+            "MAPE": 15.363204811584039,
+            "sMAPE": 12.45492744869794,
+            "records_evaluated": 211186
+        },
+        "configuration": {
+            "order": [
+                5,
+                1,
+                0
+            ],
+            "minimum_history_records": 50
+        }
+    },
+    {
+        "model": "ARIMA",
+        "horizon_days": 30,
+        "prediction_records": 205111,
+        "successful_series": 520,
+        "skipped_series": 1475,
+        "failed_series": 0,
+        "training_time_seconds": 45.38,
+        "metrics": {
+            "MAE": 4.304397131341656e+115,
+            "RMSE": 1.949426247855944e+118,
+            "MAPE": 7.755670506921902e+113,
+            "sMAPE": 32.57674226733954,
+            "records_evaluated": 205111
+        },
+        "persistence_baseline": {
+            "MAE": 388.27886339591726,
+            "RMSE": 850.4446443866377,
+            "MAPE": 22.025722221662637,
+            "sMAPE": 16.63317573707454,
+            "records_evaluated": 205111
+        },
+        "configuration": {
+            "order": [
+                5,
+                1,
+                0
+            ],
+            "minimum_history_records": 50
+        }
+    }
+]

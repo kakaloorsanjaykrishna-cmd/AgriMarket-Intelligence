@@ -1,0 +1,31 @@
+{
+    "source": "Hugging Face",
+    "repository": "DHIVAKARNAIDUSUNKARI/mandi-india-daily-prices-2001-2026",
+    "checked_at_utc": "2026-12-16T13:44:33.501925+00:00",
+    "source_file": "data\\raw\\huggingface\\data\\mandi_daily_by_year\\mandi_daily_2026.parquet",
+    "total_source_records": 582310,
+    "project_records_2026": 21720,
+    "latest_source_date": "2026-04-21",
+    "latest_project_date": "2026-04-20",
+    "project_states": [
+        "Andhra Pradesh",
+        "Telangana",
+        "Karnataka",
+        "Tamil Nadu"
+    ],
+    "project_commodities": [
+        "Tomato",
+        "Onion",
+        "Potato",
+        "Paddy",
+        "Groundnut"
+    ],
+    "records_by_state": {
+        "Andhra Pradesh": 328,
+        "Karnataka": 1601,
+        "Tamil Nadu": 18395,
+        "Telangana": 1396
+    },
+    "refresh_status": "No newer matching records found",
+    "database_import_performed": false
+}

@@ -1,0 +1,122 @@
+[
+    {
+        "Horizon_Days": 7,
+        "Model": "XGBOOST",
+        "Evaluation_Type": "Predictive_Model",
+        "MAE": 269.4217,
+        "RMSE": 545.8832,
+        "MAPE": 13.628,
+        "sMAPE": 10.7932,
+        "Records": 217678
+    },
+    {
+        "Horizon_Days": 7,
+        "Model": "PROPHET",
+        "Evaluation_Type": "Predictive_Model",
+        "MAE": 787.7671,
+        "RMSE": 2080.9606,
+        "MAPE": 50.7728,
+        "sMAPE": 33.9526,
+        "Records": 217678
+    },
+    {
+        "Horizon_Days": 7,
+        "Model": "ARIMA",
+        "Evaluation_Type": "Predictive_Model",
+        "MAE": 8.46820294036848e+38,
+        "RMSE": 3.819363545753738e+41,
+        "MAPE": 1.1376797605456963e+37,
+        "sMAPE": 35.0536,
+        "Records": 217678
+    },
+    {
+        "Horizon_Days": 7,
+        "Model": "PERSISTENCE_BASELINE",
+        "Evaluation_Type": "Baseline",
+        "MAE": 227.6177,
+        "RMSE": 523.7904,
+        "MAPE": 11.5182,
+        "sMAPE": 9.4427,
+        "Records": 217678
+    },
+    {
+        "Horizon_Days": 15,
+        "Model": "XGBOOST",
+        "Evaluation_Type": "Predictive_Model",
+        "MAE": 338.6484,
+        "RMSE": 657.4036,
+        "MAPE": 17.4823,
+        "sMAPE": 14.0588,
+        "Records": 211186
+    },
+    {
+        "Horizon_Days": 15,
+        "Model": "PROPHET",
+        "Evaluation_Type": "Predictive_Model",
+        "MAE": 840.3931,
+        "RMSE": 2648.5312,
+        "MAPE": 50.9127,
+        "sMAPE": 33.9449,
+        "Records": 211186
+    },
+    {
+        "Horizon_Days": 15,
+        "Model": "ARIMA",
+        "Evaluation_Type": "Predictive_Model",
+        "MAE": 3.8489086562058576e+19,
+        "RMSE": 1.4618687554514565e+22,
+        "MAPE": 2.0017685681510935e+18,
+        "sMAPE": 33.1355,
+        "Records": 211186
+    },
+    {
+        "Horizon_Days": 15,
+        "Model": "PERSISTENCE_BASELINE",
+        "Evaluation_Type": "Baseline",
+        "MAE": 293.4191,
+        "RMSE": 652.1083,
+        "MAPE": 15.3632,
+        "sMAPE": 12.4549,
+        "Records": 211186
+    },
+    {
+        "Horizon_Days": 30,
+        "Model": "XGBOOST",
+        "Evaluation_Type": "Predictive_Model",
+        "MAE": 428.875,
+        "RMSE": 777.7098,
+        "MAPE": 23.4861,
+        "sMAPE": 18.5542,
+        "Records": 205111
+    },
+    {
+        "Horizon_Days": 30,
+        "Model": "PROPHET",
+        "Evaluation_Type": "Predictive_Model",
+        "MAE": 949.6492,
+        "RMSE": 2828.8262,
+        "MAPE": 53.5591,
+        "sMAPE": 36.1148,
+        "Records": 205111
+    },
+    {
+        "Horizon_Days": 30,
+        "Model": "ARIMA",
+        "Evaluation_Type": "Predictive_Model",
+        "MAE": 4.304397131341656e+115,
+        "RMSE": 1.949426247855944e+118,
+        "MAPE": 7.755670506921902e+113,
+        "sMAPE": 32.5767,
+        "Records": 205111
+    },
+    {
+        "Horizon_Days": 30,
+        "Model": "PERSISTENCE_BASELINE",
+        "Evaluation_Type": "Baseline",
+        "MAE": 388.2789,
+        "RMSE": 850.4446,
+        "MAPE": 22.0257,
+        "sMAPE": 16.6332,
+        "Records": 205111
+    }
+]

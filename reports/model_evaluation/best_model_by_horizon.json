@@ -1,0 +1,29 @@
+[
+    {
+        "Horizon_Days": 7,
+        "Best_Model": "XGBOOST",
+        "Best_MAE": 269.4217,
+        "Best_RMSE": 545.8832,
+        "Baseline_MAE": 227.6177,
+        "Beats_Baseline": false,
+        "Records": 217678
+    },
+    {
+        "Horizon_Days": 15,
+        "Best_Model": "XGBOOST",
+        "Best_MAE": 338.6484,
+        "Best_RMSE": 657.4036,
+        "Baseline_MAE": 293.4191,
+        "Beats_Baseline": false,
+        "Records": 211186
+    },
+    {
+        "Horizon_Days": 30,
+        "Best_Model": "XGBOOST",
+        "Best_MAE": 428.875,
+        "Best_RMSE": 777.7098,
+        "Baseline_MAE": 388.2789,
+        "Beats_Baseline": false,
+        "Records": 205111
+    }
+]

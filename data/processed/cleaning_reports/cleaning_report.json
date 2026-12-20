@@ -1,0 +1,237 @@
+{
+    "cleaning_summary": {
+        "files_processed": 26,
+        "input_records": 2589577,
+        "output_records": 2589577,
+        "exact_duplicates_removed": 0,
+        "invalid_dates_removed": 0,
+        "invalid_modal_prices_removed": 0,
+        "invalid_min_prices_set_null": 0,
+        "invalid_max_prices_set_null": 0,
+        "min_greater_than_max_removed": 0,
+        "outlier_records_flagged": 209923
+    },
+    "state_distribution": {
+        "Tamil Nadu": 742581,
+        "Karnataka": 546348,
+        "Andhra Pradesh": 748025,
+        "Telangana": 552623
+    },
+    "commodity_distribution": {
+        "Paddy": 1518289,
+        "Groundnut": 344978,
+        "Onion": 239687,
+        "Tomato": 309742,
+        "Potato": 176881
+    },
+    "yearly_reports": [
+        {
+            "file": "south_india_prices_2001.parquet",
+            "input_records": 149,
+            "output_records": 149,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 15
+        },
+        {
+            "file": "south_india_prices_2002.parquet",
+            "input_records": 27094,
+            "output_records": 27094,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 1118
+        },
+        {
+            "file": "south_india_prices_2003.parquet",
+            "input_records": 41789,
+            "output_records": 41789,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 620
+        },
+        {
+            "file": "south_india_prices_2004.parquet",
+            "input_records": 39556,
+            "output_records": 39556,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 1179
+        },
+        {
+            "file": "south_india_prices_2005.parquet",
+            "input_records": 58217,
+            "output_records": 58217,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 3835
+        },
+        {
+            "file": "south_india_prices_2006.parquet",
+            "input_records": 98896,
+            "output_records": 98896,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 7627
+        },
+        {
+            "file": "south_india_prices_2007.parquet",
+            "input_records": 94790,
+            "output_records": 94790,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 2476
+        },
+        {
+            "file": "south_india_prices_2008.parquet",
+            "input_records": 92306,
+            "output_records": 92306,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 4200
+        },
+        {
+            "file": "south_india_prices_2009.parquet",
+            "input_records": 136202,
+            "output_records": 136202,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 12363
+        },
+        {
+            "file": "south_india_prices_2010.parquet",
+            "input_records": 123695,
+            "output_records": 123695,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 10847
+        },
+        {
+            "file": "south_india_prices_2011.parquet",
+            "input_records": 138134,
+            "output_records": 138134,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 17641
+        },
+        {
+            "file": "south_india_prices_2012.parquet",
+            "input_records": 141889,
+            "output_records": 141889,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 9916
+        },
+        {
+            "file": "south_india_prices_2013.parquet",
+            "input_records": 153570,
+            "output_records": 153570,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 13035
+        },
+        {
+            "file": "south_india_prices_2014.parquet",
+            "input_records": 159587,
+            "output_records": 159587,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 13745
+        },
+        {
+            "file": "south_india_prices_2015.parquet",
+            "input_records": 174419,
+            "output_records": 174419,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 18503
+        },
+        {
+            "file": "south_india_prices_2016.parquet",
+            "input_records": 164476,
+            "output_records": 164476,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 21882
+        },
+        {
+            "file": "south_india_prices_2017.parquet",
+            "input_records": 154493,
+            "output_records": 154493,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 13849
+        },
+        {
+            "file": "south_india_prices_2018.parquet",
+            "input_records": 94361,
+            "output_records": 94361,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 10193
+        },
+        {
+            "file": "south_india_prices_2019.parquet",
+            "input_records": 70681,
+            "output_records": 70681,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 4792
+        },
+        {
+            "file": "south_india_prices_2020.parquet",
+            "input_records": 53985,
+            "output_records": 53985,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 1243
+        },
+        {
+            "file": "south_india_prices_2021.parquet",
+            "input_records": 55672,
+            "output_records": 55672,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 1587
+        },
+        {
+            "file": "south_india_prices_2022.parquet",
+            "input_records": 84355,
+            "output_records": 84355,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 4749
+        },
+        {
+            "file": "south_india_prices_2023.parquet",
+            "input_records": 82446,
+            "output_records": 82446,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 12893
+        },
+        {
+            "file": "south_india_prices_2024.parquet",
+            "input_records": 154676,
+            "output_records": 154676,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 14283
+        },
+        {
+            "file": "south_india_prices_2025.parquet",
+            "input_records": 172419,
+            "output_records": 172419,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 6454
+        },
+        {
+            "file": "south_india_prices_2026.parquet",
+            "input_records": 21720,
+            "output_records": 21720,
+            "duplicates_removed": 0,
+            "invalid_records_removed": 0,
+            "outliers_flagged": 878
+        }
+    ]
+}

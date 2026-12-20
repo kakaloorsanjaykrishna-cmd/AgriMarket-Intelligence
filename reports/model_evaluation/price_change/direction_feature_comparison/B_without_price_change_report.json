@@ -1,0 +1,103 @@
+{
+    "experiment": "B_without_price_change",
+    "feature_count": 39,
+    "excluded_features": [
+        "Price_Change",
+        "Price_Change_Percent"
+    ],
+    "accuracy": 0.7537219730941704,
+    "balanced_accuracy": 0.6398416853336742,
+    "macro_f1": 0.6044164066586416,
+    "weighted_f1": 0.7487554130671051,
+    "confusion_matrix": [
+        [
+            13597,
+            2013,
+            1861
+        ],
+        [
+            7222,
+            65241,
+            1440
+        ],
+        [
+            11253,
+            3671,
+            5202
+        ]
+    ],
+    "classification_report": {
+        "Decrease": {
+            "precision": 0.4239523571963083,
+            "recall": 0.7782611184248183,
+            "f1-score": 0.5488969178289567,
+            "support": 17471.0
+        },
+        "Unchanged": {
+            "precision": 0.9198590059922453,
+            "recall": 0.8827923088372597,
+            "f1-score": 0.9009445687298037,
+            "support": 73903.0
+        },
+        "Increase": {
+            "precision": 0.611784076208397,
+            "recall": 0.25847162873894464,
+            "f1-score": 0.3634077334171644,
+            "support": 20126.0
+        },
+        "accuracy": 0.7537219730941704,
+        "macro avg": {
+            "precision": 0.6518651464656502,
+            "recall": 0.6398416853336742,
+            "f1-score": 0.6044164066586416,
+            "support": 111500.0
+        },
+        "weighted avg": {
+            "precision": 0.7865468885218996,
+            "recall": 0.7537219730941704,
+            "f1-score": 0.7487554130671051,
+            "support": 111500.0
+        }
+    },
+    "features": [
+        "State",
+        "District",
+        "Market",
+        "Commodity_Group",
+        "Modal_Price",
+        "Min_Price",
+        "Max_Price",
+        "Observation_Count",
+        "Variety_Count",
+        "Year",
+        "Month",
+        "Quarter",
+        "Day",
+        "DayOfWeek",
+        "DayOfYear",
+        "WeekOfYear",
+        "Month_Sin",
+        "Month_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "DayOfYear_Sin",
+        "DayOfYear_Cos",
+        "Lag_1_Observations",
+        "Lag_7_Observations",
+        "Lag_14_Observations",
+        "Lag_30_Observations",
+        "Rolling_Mean_7",
+        "Rolling_Std_7",
+        "Rolling_Median_7",
+        "Rolling_Mean_14",
+        "Rolling_Std_14",
+        "Rolling_Median_14",
+        "Rolling_Mean_30",
+        "Rolling_Std_30",
+        "Rolling_Median_30",
+        "Previous_Price",
+        "Days_Since_Previous_Observation",
+        "Arrival_Date",
+        "Target_Date_7_Day"
+    ]
+}

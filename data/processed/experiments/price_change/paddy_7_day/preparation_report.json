@@ -1,0 +1,18 @@
+{
+    "commodity": "Paddy",
+    "horizon_days": 7,
+    "target_column": "Target_Change",
+    "formula": "Target - Modal_Price",
+    "training_records": 963613,
+    "testing_records": 111500,
+    "training_mean_absolute_change": 38.39715569424655,
+    "testing_mean_absolute_change": 49.57684789237668,
+    "training_mean_change": 1.5960682244843105,
+    "testing_mean_change": 2.4076886098654713,
+    "training_date_start": "2001-11-20",
+    "training_date_end": "2021-04-26",
+    "testing_date_start": "2021-05-04",
+    "testing_date_end": "2026-04-13",
+    "train_path": "C:\\Users\\kakal\\agrimarket-intelligence\\data\\processed\\experiments\\price_change\\paddy_7_day\\train.parquet",
+    "test_path": "C:\\Users\\kakal\\agrimarket-intelligence\\data\\processed\\experiments\\price_change\\paddy_7_day\\test.parquet"
+}

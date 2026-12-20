@@ -1,0 +1,171 @@
+{
+    "experiment_description": "Retrospective anomaly-treatment sensitivity experiment. Samples are excluded when their forecast origin or target market-day matches an anomaly candidate.",
+    "anomaly_candidates": {
+        "high_concern": 36,
+        "review_and_high": 93
+    },
+    "results": [
+        {
+            "experiment": "A_original",
+            "horizon": 7,
+            "split": "train",
+            "original_rows": 1515597,
+            "removed_rows": 0,
+            "remaining_rows": 1515597,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\A_original\\7_day\\train.parquet"
+        },
+        {
+            "experiment": "A_original",
+            "horizon": 7,
+            "split": "test",
+            "original_rows": 477469,
+            "removed_rows": 0,
+            "remaining_rows": 477469,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\A_original\\7_day\\test.parquet"
+        },
+        {
+            "experiment": "A_original",
+            "horizon": 15,
+            "split": "train",
+            "original_rows": 1460027,
+            "removed_rows": 0,
+            "remaining_rows": 1460027,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\A_original\\15_day\\train.parquet"
+        },
+        {
+            "experiment": "A_original",
+            "horizon": 15,
+            "split": "test",
+            "original_rows": 463293,
+            "removed_rows": 0,
+            "remaining_rows": 463293,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\A_original\\15_day\\test.parquet"
+        },
+        {
+            "experiment": "A_original",
+            "horizon": 30,
+            "split": "train",
+            "original_rows": 1412330,
+            "removed_rows": 0,
+            "remaining_rows": 1412330,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\A_original\\30_day\\train.parquet"
+        },
+        {
+            "experiment": "A_original",
+            "horizon": 30,
+            "split": "test",
+            "original_rows": 445065,
+            "removed_rows": 0,
+            "remaining_rows": 445065,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\A_original\\30_day\\test.parquet"
+        },
+        {
+            "experiment": "B_exclude_36_high",
+            "horizon": 7,
+            "split": "train",
+            "original_rows": 1515597,
+            "removed_rows": 44,
+            "remaining_rows": 1515553,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\B_exclude_36_high\\7_day\\train.parquet"
+        },
+        {
+            "experiment": "B_exclude_36_high",
+            "horizon": 7,
+            "split": "test",
+            "original_rows": 477469,
+            "removed_rows": 27,
+            "remaining_rows": 477442,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\B_exclude_36_high\\7_day\\test.parquet"
+        },
+        {
+            "experiment": "B_exclude_36_high",
+            "horizon": 15,
+            "split": "train",
+            "original_rows": 1460027,
+            "removed_rows": 39,
+            "remaining_rows": 1459988,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\B_exclude_36_high\\15_day\\train.parquet"
+        },
+        {
+            "experiment": "B_exclude_36_high",
+            "horizon": 15,
+            "split": "test",
+            "original_rows": 463293,
+            "removed_rows": 25,
+            "remaining_rows": 463268,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\B_exclude_36_high\\15_day\\test.parquet"
+        },
+        {
+            "experiment": "B_exclude_36_high",
+            "horizon": 30,
+            "split": "train",
+            "original_rows": 1412330,
+            "removed_rows": 40,
+            "remaining_rows": 1412290,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\B_exclude_36_high\\30_day\\train.parquet"
+        },
+        {
+            "experiment": "B_exclude_36_high",
+            "horizon": 30,
+            "split": "test",
+            "original_rows": 445065,
+            "removed_rows": 25,
+            "remaining_rows": 445040,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\B_exclude_36_high\\30_day\\test.parquet"
+        },
+        {
+            "experiment": "C_exclude_93_review_high",
+            "horizon": 7,
+            "split": "train",
+            "original_rows": 1515597,
+            "removed_rows": 127,
+            "remaining_rows": 1515470,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\C_exclude_93_review_high\\7_day\\train.parquet"
+        },
+        {
+            "experiment": "C_exclude_93_review_high",
+            "horizon": 7,
+            "split": "test",
+            "original_rows": 477469,
+            "removed_rows": 48,
+            "remaining_rows": 477421,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\C_exclude_93_review_high\\7_day\\test.parquet"
+        },
+        {
+            "experiment": "C_exclude_93_review_high",
+            "horizon": 15,
+            "split": "train",
+            "original_rows": 1460027,
+            "removed_rows": 108,
+            "remaining_rows": 1459919,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\C_exclude_93_review_high\\15_day\\train.parquet"
+        },
+        {
+            "experiment": "C_exclude_93_review_high",
+            "horizon": 15,
+            "split": "test",
+            "original_rows": 463293,
+            "removed_rows": 45,
+            "remaining_rows": 463248,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\C_exclude_93_review_high\\15_day\\test.parquet"
+        },
+        {
+            "experiment": "C_exclude_93_review_high",
+            "horizon": 30,
+            "split": "train",
+            "original_rows": 1412330,
+            "removed_rows": 102,
+            "remaining_rows": 1412228,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\C_exclude_93_review_high\\30_day\\train.parquet"
+        },
+        {
+            "experiment": "C_exclude_93_review_high",
+            "horizon": 30,
+            "split": "test",
+            "original_rows": 445065,
+            "removed_rows": 45,
+            "remaining_rows": 445020,
+            "output_file": "data\\processed\\experiments\\anomaly_treatment\\C_exclude_93_review_high\\30_day\\test.parquet"
+        }
+    ]
+}

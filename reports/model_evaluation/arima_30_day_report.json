@@ -1,0 +1,31 @@
+{
+    "model": "ARIMA",
+    "horizon_days": 30,
+    "prediction_records": 205111,
+    "successful_series": 520,
+    "skipped_series": 1475,
+    "failed_series": 0,
+    "training_time_seconds": 45.38,
+    "metrics": {
+        "MAE": 4.304397131341656e+115,
+        "RMSE": 1.949426247855944e+118,
+        "MAPE": 7.755670506921902e+113,
+        "sMAPE": 32.57674226733954,
+        "records_evaluated": 205111
+    },
+    "persistence_baseline": {
+        "MAE": 388.27886339591726,
+        "RMSE": 850.4446443866377,
+        "MAPE": 22.025722221662637,
+        "sMAPE": 16.63317573707454,
+        "records_evaluated": 205111
+    },
+    "configuration": {
+        "order": [
+            5,
+            1,
+            0
+        ],
+        "minimum_history_records": 50
+    }
+}

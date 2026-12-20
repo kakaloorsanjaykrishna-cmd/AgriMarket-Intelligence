@@ -1,0 +1,69 @@
+{
+    "experiment": "Paddy 7-day price change",
+    "target": "Target_Change",
+    "training_records": 963613,
+    "testing_records": 111500,
+    "fit_records": 922179,
+    "validation_records": 41434,
+    "validation_boundary": "2019-05-21",
+    "best_estimators": 23,
+    "features": [
+        "Min_Price",
+        "Max_Price",
+        "Observation_Count",
+        "Variety_Count",
+        "Year",
+        "Month",
+        "Quarter",
+        "Day",
+        "DayOfWeek",
+        "DayOfYear",
+        "WeekOfYear",
+        "Month_Sin",
+        "Month_Cos",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "DayOfYear_Sin",
+        "DayOfYear_Cos",
+        "Lag_1_Observations",
+        "Lag_7_Observations",
+        "Lag_14_Observations",
+        "Lag_30_Observations",
+        "Rolling_Mean_7",
+        "Rolling_Std_7",
+        "Rolling_Median_7",
+        "Rolling_Mean_14",
+        "Rolling_Std_14",
+        "Rolling_Median_14",
+        "Rolling_Mean_30",
+        "Rolling_Std_30",
+        "Rolling_Median_30",
+        "Previous_Price",
+        "Price_Change",
+        "Price_Change_Percent",
+        "Days_Since_Previous_Observation",
+        "State",
+        "District",
+        "Market",
+        "Commodity_Group"
+    ],
+    "delta_model": {
+        "MAE": 52.972775726979414,
+        "RMSE": 147.2148221792451
+    },
+    "zero_change_baseline": {
+        "MAE": 49.57684789237668,
+        "RMSE": 158.54738576814788
+    },
+    "reconstructed_future_price_model": {
+        "MAE": 52.972775726979414,
+        "RMSE": 147.2148221792451
+    },
+    "persistence_baseline": {
+        "MAE": 49.57684789237668,
+        "RMSE": 158.54738576814788
+    },
+    "direction_accuracy_percent": 19.56053811659193,
+    "model_path": "C:\\Users\\kakal\\agrimarket-intelligence\\models\\xgboost\\paddy_7_day_price_change.json",
+    "prediction_path": "C:\\Users\\kakal\\agrimarket-intelligence\\reports\\model_evaluation\\price_change\\paddy_7_day\\predictions.parquet"
+}
