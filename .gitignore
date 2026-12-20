@@ -59,3 +59,5 @@ frontend/.env.*.local
 
 # Frontend generated files
 frontend/tsconfig.tsbuildinfo
+# Local Git history backup
+frontend/.git-backup/
