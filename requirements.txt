@@ -25,3 +25,5 @@ ipykernel
 pytest
 email-validator
 
+
+PyJWT
